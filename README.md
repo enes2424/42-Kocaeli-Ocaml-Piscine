@@ -7,17 +7,17 @@
 <tr style="display:flex; justify-content:space-around; paddind:0;">
 <td style="padding:0; margin:0;">
 
-| Proje Adı                         | Proje Durumu                              |
-| :-:                               | :-:                                       |
-| [ocaml00][ocaml00_tree]           | [![ocaml00_badge]][ocaml00_tree]          | 
-| [ocaml01][ocaml01_tree]           | [![ocaml01_badge]][ocaml01_tree]          |
-| [ocaml02][ocaml02_tree]           | [![ocaml02_badge]][ocaml02_tree]          |
-| [ocaml03][ocaml03_tree]           | [![ocaml03_badge]][ocaml03_tree]          |
-| [ocaml04][ocaml04_tree]           | [![ocaml04_badge]][ocaml04_tree]          |
-| [ocaml05][ocaml05_tree]           | [![ocaml05_badge]][ocaml05_tree]          |
-| [ocaml06][ocaml06_tree]           | [![ocaml06_badge]][ocaml06_tree]          |
-| [ocaml07][ocaml07_tree]           | [![ocaml07_badge]][ocaml07_tree]          |
-| [ocaml08][ocaml08_tree]           | [![ocaml08_badge]][ocaml08_tree]          |
+|        Proje Adı        |           Proje Durumu           |
+| :---------------------: | :------------------------------: |
+| [ocaml00][ocaml00_tree] | [![ocaml00_badge]][ocaml00_tree] |
+| [ocaml01][ocaml01_tree] | [![ocaml01_badge]][ocaml01_tree] |
+| [ocaml02][ocaml02_tree] | [![ocaml02_badge]][ocaml02_tree] |
+| [ocaml03][ocaml03_tree] | [![ocaml03_badge]][ocaml03_tree] |
+| [ocaml04][ocaml04_tree] | [![ocaml04_badge]][ocaml04_tree] |
+| [ocaml05][ocaml05_tree] | [![ocaml05_badge]][ocaml05_tree] |
+| [ocaml06][ocaml06_tree] | [![ocaml06_badge]][ocaml06_tree] |
+| [ocaml07][ocaml07_tree] | [![ocaml07_badge]][ocaml07_tree] |
+| [ocaml08][ocaml08_tree] | [![ocaml08_badge]][ocaml08_tree] |
 
 </td></tr>
 
